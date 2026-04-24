@@ -6,7 +6,7 @@ if ! command -v az >/dev/null 2>&1; then
   exit 1
 fi
 
-RESOURCE_GROUP="$1"
+RESOURCE_GROUP="office-aks-rg"
 LOCATION="westus3"
 CLUSTER_NAME="office-aks"
 NODE_COUNT="1"

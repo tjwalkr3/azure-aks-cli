@@ -7,7 +7,7 @@ if ! command -v az >/dev/null 2>&1; then
   exit 1
 fi
 
-RESOURCE_GROUP="$1"
+RESOURCE_GROUP="office-aks-rg"
 CLUSTER_NAME="office-aks"
 NO_WAIT="true"
 
