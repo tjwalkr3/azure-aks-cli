@@ -10,7 +10,7 @@ RESOURCE_GROUP="office-aks-rg"
 LOCATION="westus3"
 CLUSTER_NAME="office-aks"
 NODE_COUNT="1"
-NODE_VM_SIZE="Standard_A4_v2"
+NODE_VM_SIZE="Standard_B2s_v2"
 MIN_COUNT="1"
 MAX_COUNT="5"
 KUBECONFIG_FILE="./$CLUSTER_NAME-kubeconfig"
@@ -47,8 +47,7 @@ else
     --enable-cluster-autoscaler \
     --min-count "$MIN_COUNT" \
     --max-count "$MAX_COUNT" \
-    --cluster-autoscaler-profile scan-interval=30s,scale-down-unneeded-time=5m,scale-down-delay-after-add=5m \
-    --enable-gateway-api
+    --cluster-autoscaler-profile scan-interval=30s,scale-down-unneeded-time=5m,scale-down-delay-after-add=5m
 fi
 
 mkdir -p "$(dirname "$KUBECONFIG_FILE")"
